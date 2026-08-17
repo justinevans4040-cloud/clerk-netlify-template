@@ -57,3 +57,6 @@ Learn more about [Clerk](https://clerk.dev).
   ```
 Your new site should now be up and running!
 
+
+## Repository Operations Template
+This repository follows the standard operating files: STATUS.md, ROADMAP.md, CHANGELOG.md, CONTRIBUTING.md, SECURITY.md, GOVERNANCE.md, and REPO_TEMPLATE.md.
